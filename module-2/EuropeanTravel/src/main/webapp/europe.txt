@@ -1,0 +1,5 @@
+Bruges,Belgium,Belfry of Bruges
+Amsterdam,Netherlands,Anne Frank House
+London,United Kingdom,Big Ben
+Paris,France,Eiffel Tower
+Edinburgh,United Kingdom,Edinburgh Castle
