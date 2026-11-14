@@ -1,0 +1,5 @@
+Bruges,Belgium,Belfry of Bruges,2019,Belgian Waffles
+Amsterdam,Netherlands,Anne Frank House,2023,Stroopwafel
+London,United Kingdom,Big Ben,2021,Fish and Chips
+Paris,France,Eiffel Tower,2024,Croissant
+Edinburgh,United Kingdom,Edinburgh Castle,2022,Haggis

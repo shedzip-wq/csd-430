@@ -1,0 +1,47 @@
+%>
+/*
+ * Sheridan Dela Cruz
+ * October 31, 2026
+ * Updated on November 13, 2026
+ * CSD 430, Module 2.2 and Module 4.2
+ * Description: This JSP page reads travel destination data from a text file and displays the information in an HTML table. The page uses
+ * JSP Scriptlets to process the file and an external CSS file to control the appearance of the webpage.
+ */
+%>
+
+/* Set the overall appearance of the webpage */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+/* Format the main page title */
+h1 {
+    color: navy;
+}
+
+/* Format the table */
+table {
+    border-collapse: collapse;
+    width: 80%;
+    background-color: white;
+}
+
+/* Format table header cells */
+th {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+}
+
+/* Format table data cells */
+td {
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+/* Alternate row coloring for readability */
+tr:nth-child(even) {
+    background-color: #eeeeee;
+}
